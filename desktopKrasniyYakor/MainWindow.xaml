@@ -1,0 +1,53 @@
+﻿<Window x:Class="desktopKrasniyYakor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:desktopKrasniyYakor"
+        mc:Ignorable="d"
+        Title="Авторизация" Height="370" Width="320" ResizeMode="NoResize">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" >
+            <Image Source="/images/logopng.png"
+                   Height="150"></Image>
+            <Label Content="Введите логин:"
+                   FontFamily="Times New Roman"
+                   HorizontalAlignment="Center"
+                   FontSize="17"></Label>
+            <TextBox x:Name="txtLogin"
+                     Height="25"
+                     FontFamily="Times New Roman"
+                     FontSize="17"></TextBox>
+            <Label Content="Введите пароль"
+                   FontFamily="Times New Roman"
+                   HorizontalAlignment="Center"
+                   FontSize="17"></Label>
+            <PasswordBox x:Name="txtPassword"
+                         Height="25"
+                         FontFamily="Times New Roman"
+                         FontSize="17"></PasswordBox>
+            <Button x:Name="btnAuth"
+                    Content="Авторизоваться"
+                    Height="35" FontSize="17"
+                    FontWeight="Bold"
+                    Background="Red"
+                    BorderThickness="0"
+                    Margin="0,10,0,0"
+                    FontFamily="Times New Roman"
+                    Foreground="White"
+                    Click="btnAuth_Click"
+                    
+                    >
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+                <Button.Effect>
+                    <DropShadowEffect Color="Black" Direction="310" ShadowDepth="4" Opacity="0.3"/>
+                </Button.Effect>
+            </Button>
+        </StackPanel>
+
+    </Grid>
+</Window>
